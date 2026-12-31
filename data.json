@@ -1,42 +1,23 @@
 {
-    "threats": [
-        {
-            "type": "shahed",
-            "lat": 50.9077,
-            "lon": 34.7981,
-            "angle": 0,
-            "name": "Shahed",
-            "location": "Суми",
-            "time": "20:39",
-            "sort_key": 1798663164.0
-        },
-        {
-            "type": "shahed",
-            "lat": 47.8388,
-            "lon": 35.1396,
-            "angle": 0,
-            "name": "Shahed",
-            "location": "Запор",
-            "time": "20:34",
-            "sort_key": 1798662887.0
-        },
-        {
-            "type": "shahed",
-            "lat": 49.9935,
-            "lon": 36.2304,
-            "angle": 0,
-            "name": "Shahed",
-            "location": "Харк",
-            "time": "20:32",
-            "sort_key": 1798662737.0
-        }
-    ],
+    "threats": [],
     "news": [
         {
-            "time": "21:24",
-            "sort_key": 1798665860.681522,
+            "time": "01:46",
+            "sort_key": 1798681615.350422,
             "text": "Українська балістика: ОТРК \"Сапсан\" 💥https://t.me/operativnoZSU/",
             "channel": "Operativnozsu"
+        },
+        {
+            "time": "00:41",
+            "sort_key": 1798677707.0,
+            "text": "1 БпЛА над Ліснеupd: Кружляє Руська Лозоваupd 02:56 Без фіксації ㅤ Надіслати новину @Kharkiv_Lifebot👉ПІДПИСАТИСЯ",
+            "channel": "Kharkivlife"
+        },
+        {
+            "time": "00:40",
+            "sort_key": 1798677625.0,
+            "text": "🚨 м. Харків — повітряна тривогаЗагроза по БпЛА 🟡ㅤ Надіслати новину @Kharkiv_Lifebot👉ПІДПИСАТИСЯ",
+            "channel": "Kharkivlife"
         },
         {
             "time": "20:39",
